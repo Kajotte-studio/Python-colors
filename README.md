@@ -130,6 +130,12 @@ Detailed implementation details and the logic behind this class structure can be
 
 ---
 
+### Documentation
+* [kajotte-studio.com/docs](https://kajotte-studio.com/docs)
+* [Full List](https://kajotte-studio.com/docs_list_en.html)
+
+---
+
 ## ⚖️ License & Documentation
 
 ### License: MIT License.
