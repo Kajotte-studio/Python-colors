@@ -1,5 +1,7 @@
 [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-Kajotte--Studio-ea4aaa?style=for-the-badge&logo=github-sponsors)](https://kajotte-studio.com/support_en.html)
+
 # Kajotte Studio: Terminal Colors
+## kajotte-studio-tools
 
 ![Python Version](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
 ![Status](https://img.shields.io/badge/status-stable-brightgreen)
@@ -11,7 +13,6 @@
 [![Python Quality Check](https://github.com/Kajotte-studio/python-colors/actions/workflows/python-app.yml/badge.svg)](https://github.com/Kajotte-studio/python-colors/actions)
 ![Code Quality](https://github.com/Kajotte-studio/Python-colors/workflows/CodeQL/badge.svg)
 ![GitHub Actions Quality](https://img.shields.io/github/check-runs/Kajotte-studio/Python-colors/main?style=flat-square&label=quality%20check)
-
 
 A professional, zero-dependency ANSI color encapsulation library for Python. Designed by **Kajotte Studio** for developers who value clean code and terminal aesthetics.
 
