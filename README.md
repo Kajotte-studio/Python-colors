@@ -10,7 +10,7 @@ kajotte-studio-tools
 
 ![Dependabot](https://img.shields.io/badge/Dependabot-Active-0250a3?style=flat&logo=dependabot)
 ![Security Policy](https://img.shields.io/badge/Security-Policy%20Active-success?style=flat&logo=github-security)
-[![Python Quality Check](https://github.com/Kajotte-studio/python-colors/actions/workflows/python-app.yml/badge.svg)](https://github.com/Kajotte-studio/python-colors/actions)
+[![Python Quality Check](https://github.com/Kajotte-studio/Python-colors/actions/workflows/python-app.yml/badge.svg)](https://github.com/Kajotte-studio/Python-colors/actions)
 ![Code Quality](https://github.com/Kajotte-studio/Python-colors/workflows/CodeQL/badge.svg)
 ![GitHub Actions Quality](https://img.shields.io/github/check-runs/Kajotte-studio/Python-colors/main?style=flat-square&label=quality%20check)
 
@@ -26,10 +26,11 @@ A professional, zero-dependency ANSI color encapsulation library for Python. Des
 This package provides a complete set of ANSI escape sequences for terminal text styling. It includes standard and bright variants for both foreground and background colors.
 
 ### Key Features:
-* **Zero Dependencies**: Pure Python, no external bloat.
-* **Full Palette**: 16 text colors and 16 background colors.
-* **Minimalist API**: Simple class-based access to ANSI codes.
-* **Cross-Platform**: Initialized for modern terminal emulators.
+- **Zero Dependencies**: Pure Python, no external bloat.
+- **Full Palette**: 16 text colors and 16 background colors.
+- **Progress Utilities**: Built-in `ProgressBar` for loops/batch jobs and `Timer` for countdowns.
+- **Minimalist API**: Simple class-based access to ANSI codes.
+- **Cross-Platform**: Enables ANSI/VT100 processing on Windows via Win32 API (`ctypes`) with no subprocess calls.
 
 ---
 
@@ -51,27 +52,27 @@ pip install git+https://github.com/Kajotte-studio/Python-colors.git
 
 ### 🛠 Usage
 Simply import the Colors class and use f-strings to style your output.
-```bash
+```python
 from kajotte_tools import Colors
 ```
 
 ### Foreground colors
-```bash
+```python
 print(f"{Colors.GREEN}Success:{Colors.RESET} Operation completed.")
 print(f"{Colors.BR_CYAN}Notice:{Colors.RESET} System update available.")
 ```
 
 ### Background colors
-```bash
+```python
 print(f"{Colors.BG_RED}{Colors.WHITE} CRITICAL ERROR {Colors.RESET}")
 print(f"{Colors.BG_BR_YELLOW}{Colors.BLACK} WARNING {Colors.RESET} Check logs.")
 ```
 
 ### Alternative
-```bash
+```python
 import kajotte_tools as kt
 ```
-```bash
+```python
 print(kt.Colors.GREEN + "Clean code!" + kt.Colors.RESET)
 ```
 
@@ -79,7 +80,7 @@ print(kt.Colors.GREEN + "Clean code!" + kt.Colors.RESET)
 
 Instantly visualize the full palette of 32 colors and available formatting styles in your terminal.
 
-```bash
+```python
 Colors.preview()
 ```
 
@@ -114,12 +115,31 @@ session.start()
 ```
 
 **Features:**
- * **Dynamic Progress Bar:** Visual feedback of the task's completion.
- * **Auto-formatting:** Professional headers and completion summaries.
- * **Time Management:** Shows remaining time in seconds.
+- **Dynamic Progress Bar:** Visual feedback of the task's completion.
+- **Auto-formatting:** Professional headers and completion summaries.
+- **Time Management:** Shows remaining time in seconds.
 
 Perfect for background processes, data optimization, or educational sessions.
 
+### Process Progress Bar
+Track real progress in loops, file scans, and batch operations using a lightweight ANSI bar.
+
+```python
+import time
+from kajotte_tools import ProgressBar
+
+files = ["audit_1.py", "audit_2.py", "audit_3.py"]
+
+with ProgressBar(len(files), task="Auditing files") as bar:
+    for name in files:
+        time.sleep(0.1)  # Your actual task here
+        bar.update(1, detail=name)
+```
+
+**Features:**
+- **Context Manager Support:** Works with `with` (plus manual `start()`, `update()`, and `finish()` calls).
+- **Low Overhead:** Redraws are throttled to ~20 Hz so tight loops stay fast.
+- **Clean Output:** Truncates long detail labels and clears trailing line characters (`\033[K`).
 
 ---
 
@@ -132,8 +152,8 @@ Detailed implementation details and the logic behind this class structure can be
 ---
 
 ### Documentation
-* [kajotte-studio.com/docs](https://kajotte-studio.com/docs)
-* [Full List](https://kajotte-studio.com/docs_list_en.html)
+- [kajotte-studio.com/docs](https://kajotte-studio.com/docs)
+- [Full List](https://kajotte-studio.com/docs_list_en.html)
 
 ---
 
@@ -141,8 +161,8 @@ Detailed implementation details and the logic behind this class structure can be
 
 ### License: MIT License.
 
- * Official Website: [Kajotte-studio.com](https://Kajotte-studio.com)
- * Technical Support: [Kajotte-studio.com/docs](https://Kajotte-studio.com/docs)
+- Official Website: [Kajotte-studio.com](https://Kajotte-studio.com)
+- Technical Support: [Kajotte-studio.com/docs](https://Kajotte-studio.com/docs)
 
 ## 💡 Philosophy
 "Simplicity is the ultimate sophistication."
