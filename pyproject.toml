@@ -4,14 +4,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "kajotte-studio-tools"
-version = "1.2.2"
+version = "1.3.0"
 authors = [
-  { name="Kajotte Studio", email="support@kajotte-studio.com" },
+    { name = "Kajotte Studio", email = "support@kajotte-studio.com" },
 ]
 description = "Professional ANSI terminal styling and productivity tools"
 readme = "README.md"
-license = { text="MIT" }
-requires-python = ">=3.6"
+license = { text = "MIT" }
+requires-python = ">=3.10"
 classifiers = [
     "Programming Language :: Python :: 3",
     "License :: OSI Approved :: MIT License",
@@ -27,3 +27,5 @@ packages = ["kajotte_tools"]
 [project.urls]
 "Homepage" = "https://kajotte-studio.com"
 "Documentation" = "https://kajotte-studio.com/docs"
+"Repository" = "https://github.com/Kajotte-studio/Python-colors"
+"Issues" = "https://github.com/Kajotte-studio/Python-colors/issues"
