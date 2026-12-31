@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Kajotte Studio Tools (Python-colors).
 
-Minimalist, zero-dependency ANSI terminal utilities for Python 3.10+:
+Minimalist, zero-dependency ANSI terminal utilities for Python 3:
     - Colors: 16 foreground and 16 background ANSI color constants.
     - Tokens: Standardized terminal status indicators.
     - Timer: Countdown timer with a real-time visual progress bar.
